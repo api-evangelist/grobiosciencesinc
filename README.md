@@ -1,4 +1,4 @@
-# Grobiosciencesinc
+# GRO Biosciences
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,13 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Grobiosciencesinc is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+GRO Biosciences is a biotechnology company focused on expanding the amino acid alphabet to develop novel protein‑based therapeutics. The firm leverages its proprietary NSAA chemistries, such as DuraLogic™ and ProGly™, to create more stable and less immunogenic biologics for treating autoimmune diseases and other conditions. Their platform aims to redefine therapeutic design by enabling new protein building blocks, accelerating drug discovery and improving patient outcomes. The company’s website highlights its scientific mission, partnership with Bayer, and ongoing pipeline development.
 
-**Areas:** Company
+**Areas:** Biotechnology · Protein Therapeutics · NSAA Chemistry · Drug Discovery · Autoimmune Diseases
 
-## Grobiosciencesinc on APIs.io
+## GRO Biosciences on APIs.io
 
-Everything profiled for Grobiosciencesinc is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/grobiosciencesinc/](https://apis.io/providers/grobiosciencesinc/)** — or go straight to one of the APIs or properties below.
+Everything profiled for GRO Biosciences is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/grobiosciencesinc/](https://apis.io/providers/grobiosciencesinc/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Grobio API](https://apis.io/apis/grobiosciencesinc/grobio-api/) — API for Grobio Biosciences
 
 ### Published properties
 
@@ -80,17 +84,17 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Grobiosciencesinc Domain Security](https://apis.io/security/grobiosciencesinc/grobiosciencesinc-domain-security/)
+- [GRO Biosciences Domain Security](https://apis.io/security/grobiosciencesinc/grobiosciencesinc-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://equityzen.com/company/grobiosciencesinc)
+- [Website](https://grobio.com)
 
 ## API Evangelist rating
 
-**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-03
+**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -140,7 +144,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Grobiosciencesinc: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for GRO Biosciences: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
